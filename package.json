@@ -1,0 +1,13 @@
+{
+  "name": "sandos-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server para desarrollo local - Evita problemas de CORS",
+  "main": "proxy-server.js",
+  "scripts": {
+    "proxy": "node proxy-server.js"
+  },
+  "keywords": ["proxy", "cors", "development"],
+  "author": "",
+  "license": "ISC"
+}
+

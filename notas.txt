@@ -1,0 +1,11 @@
+El nombre debe tener el siguiente formato
+
+Procesador [Marca Ejemplo: Intel] [Modelo Ejemplo: Core i5-13400], [Frecuencia Ejemplo: 2.5GHz] , [Socket Ejemplo: LGA 1700] , [CANTIDAD NUCLEOS Ejemplo: 6-Core] , [CANTIDAD THREADS Ejemplo: 12-Threads] , [TIPO GRÁFICOS Ejemplo: Sin Gráficos]
+
+Ejemplos:
+Procesador Intel Core i5-12400F, 2.5GHz, LGA1700, 6-Core / 12-Threads, Sin Gráficos
+
+Placa Madre [Marca Ejemplo: Asus] [Modelo Ejemplo: H610M-F] , [Socket Ejemplo: LGA1700] , [CANTIDAD SLOT RAM + FORMATO DDR Ejemplo: 4x DDR4], [CANTIDAD M.2 Ejemplo: 1x M.2.], [ PCi E 4.0 Ejemplo: 4], [VGA Ejemplo: VGA], [Micro ATX Ejemplo: Micro ATX]
+
+Ejemplos:
+Placa Madre Asus H610M-F , LGA1700 , 4x DDR4, 1x M.2. , PCi E 4.0, VGA, Micro ATX
